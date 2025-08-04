@@ -1,0 +1,104 @@
+#portfolio .portfolio-header {
+  text-align: center;
+}
+
+#portfolio .portfolio-header h2 {
+  font-size: 40px;
+  font-weight: 700;
+  font-family: "Source Sans 3", sans-serif;
+  border-bottom: 2px solid #7b0d91;
+  width: 25%;
+  position: relative;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 10px 0;
+}
+h2 {
+  color: #7b0d91;
+}
+
+#portfolio .portfolio-header h2::before {
+  content: "";
+  width: 130px;
+  height: 10px;
+  border-bottom: 1px solid #7b0d91;
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  transform: translatex(-50%);
+}
+
+#portfolio .portfolio-header h2::after {
+  content: "";
+
+  width: 130px;
+  height: 10px;
+  border-bottom: 1px solid #7b0d91;
+  position: absolute;
+  top: 62px;
+  left: 50%;
+  transform: translatex(-50%);
+}
+
+#portfolio .portfolio-header li a {
+  color: rgb(51, 51, 51);
+}
+
+#portfolio .portfolio-header li a span {
+  color: #7b0d91;
+}
+
+#portfolio .portfolio-content {
+  padding: 20px 0;
+}
+
+#portfolio .portfolio-content .portfolio-contanaier {
+  width: 33.333%;
+  float: left;
+  padding: 10px 15px;
+}
+
+#portfolio .portfolio-content .portfolio-contanaier img {
+  width: 100%;
+}
+
+#portfolio .portfolio-content .portfolio-contanaier .portfolio-img {
+  position: relative;
+}
+
+#portfolio
+  .portfolio-content
+  .portfolio-contanaier
+  .portfolio-img
+  .portfolio-layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+#portfolio .portfolio-content .portfolio-contanaier .por-icon {
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  bottom: 20px;
+  right: 15px;
+}
+
+#portfolio .portfolio-content .portfolio-contanaier .por-icon i {
+  color: #7b0d91;
+}
+
+#portfolio
+  .portfolio-content
+  .portfolio-contanaier
+  .portfolio-img:hover
+  .portfolio-layer {
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.57);
+}
+
+.p {
+  border-bottom: 2px solid #7b0d91;
+}

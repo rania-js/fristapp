@@ -1,0 +1,27 @@
+section {
+  height: 70vh;
+  /* margin-top: 90px; */
+}
+.join {
+  background-color: #7b0d91;
+  border-radius: 18px;
+  height: 50px;
+}
+.img {
+  background-image: url(/img/4678031.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right;
+}
+.p {
+  padding: 100px 0;
+}
+i {
+  font-size: 20px;
+  font-weight: 400;
+  color: rgb(58, 37, 117);
+}
+
+.f {
+  border-bottom: 2px rgb(58, 37, 117) solid;
+}

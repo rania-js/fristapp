@@ -1,0 +1,182 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+#end .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+#end .container .Subscribe {
+  width: 50%;
+}
+#end .about {
+  width: 25%;
+}
+.logo {
+  margin-bottom: 20px;
+}
+.logo i {
+  font-size: 45px;
+}
+.logo span {
+  font-weight: 700;
+  font-size: 32px;
+  color: #7b0d91;
+}
+
+#end .about div {
+  display: flex;
+  margin: 0;
+}
+#end .about div .img {
+  width: 40px;
+  height: 40px;
+  padding-top: 5px;
+}
+#end .about div .img img {
+  width: 100%;
+}
+#end .about div {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0;
+  padding-left: 15px;
+}
+#end .about p {
+  font-size: 16px;
+  font-weight: 400;
+  white-space: pre-line;
+  margin: 0;
+}
+
+#end .about h3 {
+  font-size: 19px;
+  font-weight: 700;
+  text-align: center;
+  position: relative;
+}
+#end .about h3::before {
+  background-color: gray;
+  content: "";
+  position: absolute;
+  width: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 40px;
+  height: 2px;
+  border-bottom: 2px solid #4f4f5a;
+}
+
+#end .about ul {
+  margin-top: 40px;
+  display: flex;
+  padding-left: 0;
+  justify-content: space-around;
+}
+#end .about ul li a i {
+  color: #7b0d91;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+#end .Subscribe {
+  margin: 0 auto;
+  padding-left: 15px;
+}
+#end .Subscribe h3 {
+  font-size: 19px;
+  font-weight: 700;
+}
+#end .Subscribe .Subscribe-text p {
+  font-size: 16px;
+  font-weight: 400;
+  margin-top: 0;
+}
+#end .Subscribe .Subscribe-data input {
+  display: inline-block;
+  width: 78%;
+  height: 40px;
+  border-color: transparent;
+  margin-bottom: 10px;
+}
+#end .Subscribe .Subscribe-data button {
+  height: 41px;
+  width: 20%;
+  background-color: #7b0d91;
+  color: white;
+  border-color: transparent;
+  font-size: 15px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+#end .Subscribe .Subscribe-data button:hover {
+  background-color: #4d065c;
+}
+#end .Subscribe .links ul {
+  padding: 0;
+  display: flex;
+  column-gap: 20px;
+  flex-wrap: wrap;
+}
+#end .Subscribe .links ul li {
+  width: calc((100% - 40px) / 2);
+  margin: 0;
+  height: 30px;
+  padding-top: 5px;
+  transition-duration: 0.5s;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+#end .Subscribe .links ul li a {
+  color: #7b0d91;
+}
+#end .Subscribe .links ul li:hover {
+  transform: translateX(10px);
+  background-color: #7b0d91;
+  color: white;
+}
+#end .Subscribe .links ul li:hover a {
+  color: white;
+}
+#end .contact {
+  width: 25%;
+  padding-left: 15px;
+}
+#end .container {
+  padding-bottom: 30px;
+  padding-top: 30px;
+}
+#end .contact ul {
+  padding: 0;
+}
+
+#end .contact ul li {
+  margin: 15px 0;
+}
+#end .contact ul li i {
+  font-size: 22px;
+  font-weight: 900;
+  color: #7b0d91;
+  width: 30px;
+}
+#end .contact ul li a {
+  color: #7b0d91;
+}
+#end .contact .map p {
+  width: 90%;
+  margin: 0;
+}
+#end .contact .map {
+  display: flex;
+}
+#end .contact .map i {
+  padding-top: 10px;
+}

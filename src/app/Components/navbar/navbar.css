@@ -1,0 +1,33 @@
+.logo i {
+  font-size: 45px;
+}
+.logo span {
+  font-weight: 700;
+  font-size: 32px;
+  color: #7b0d91;
+}
+
+.links a {
+  margin: 0 30px;
+  color: #7b0d91;
+  font-family: "Lato", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+.links a:hover {
+  color: #cc21ee;
+}
+.act {
+  color: white !important;
+  background-color: #7b0d91;
+  border-radius: 8px;
+}
+
+form {
+  padding-left: 25px;
+}
+
+form i {
+  font-size: 18px;
+  color: #7b0d91;
+}

@@ -1,0 +1,29 @@
+.img {
+  width: 150px;
+  height: 150px;
+  border-radius: 100%;
+  background-image: url(/img/1_Klh1l7wkoG6PDPb9A5oCHQ.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+.form-group {
+  margin: 7px 0;
+}
+
+label,
+span,
+button {
+  color: rgb(58, 37, 117);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+button {
+  border: 1px rgb(58, 37, 117) solid;
+}
+
+button:hover {
+  background-color: rgb(58, 37, 117);
+  color: white;
+}
